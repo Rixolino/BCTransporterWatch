@@ -2,7 +2,7 @@
   "item": {
     "id": "com.rix19.betacloud.transporter",
     "restype": "quick_app",
-    "name": "BC. Transporter for Xiaomi Watch",
+    "name": "BC. Transporter",
     "description": "Live train and bus times on your watch: departures, arrivals, delays, stops and favourites, in 15 languages.",
     "preview": [
       "media/104988.png",
